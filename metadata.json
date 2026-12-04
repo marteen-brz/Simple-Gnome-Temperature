@@ -1,0 +1,6 @@
+{
+  "uuid": "simple-temperature@marteen-brz",
+  "name": "Simple Gnome Temperature",
+  "description": "Shows CPU and NVIDIA GPU temperatures in the top bar, updated every second.",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"]
+}
